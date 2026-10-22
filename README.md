@@ -18,7 +18,7 @@ My repositories show a strong interest in:
 - Full-stack web development (.NET, C#, Java, Spring Boot, React, Angular)  
 - Cloud, Docker, CI/CD, and GitHub Actions  
 - Automation tools, API integrations, and secure development workflows  
--  
+  
 I enjoy turning ideas into working software, exploring new technologies, and improving my development skills through real projects, experiments, university work, and open-source exercises.  
 ---  
 ## 🔭 Currently  
